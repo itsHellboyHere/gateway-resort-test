@@ -1,0 +1,10 @@
+.panel{position:sticky;top:0;height:100vh;height:100svh;padding:var(--edge)}
+.frame{position:relative;height:100%;border-radius:var(--r);overflow:hidden;color:#fff;background:var(--river);transform-origin:50% 0}
+.bg{object-fit:cover}
+.frame::after{content:'';position:absolute;inset:0;background:linear-gradient(rgba(6,36,42,.14),transparent 30%,rgba(6,36,42,.2) 45%,rgba(6,36,42,.86))}
+.dim::before{content:'';position:absolute;inset:0;z-index:1;background:linear-gradient(rgba(6,28,36,.72),transparent 34%)}
+.copy{position:absolute;z-index:2;inset:auto 20px clamp(40px,7vh,76px);display:grid;justify-items:center;text-align:center}
+.word{font-size:clamp(96px,14.5vw,236px);margin-bottom:.1em}.copy p{font-size:18px;max-width:50ch}.copy a{margin-top:26px}
+.fade{position:absolute;inset:0;z-index:3;background:#04191d;opacity:0;pointer-events:none}
+.side{position:absolute;z-index:2;top:clamp(90px,14vh,130px);right:clamp(20px,5vw,80px);width:clamp(130px,17vw,240px);border-radius:16px;overflow:hidden}.side img{width:100%;height:auto}
+@media(max-width:700px){.panel{height:80vh;height:80svh}.side{width:128px;right:20px}}

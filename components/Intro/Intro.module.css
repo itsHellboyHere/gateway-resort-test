@@ -1,0 +1,4 @@
+.intro{padding:clamp(110px,15vw,230px) var(--gut);text-align:center}
+.intro h2{font-size:clamp(35px,5.3vw,84px);line-height:1.24;max-width:21ch;margin:0 auto;text-wrap:wrap}
+.intro img{display:inline-block;width:1.75em;height:.8em;object-fit:cover;border-radius:99px;vertical-align:-.08em;margin:0 .08em}
+.intro>a{margin-top:clamp(36px,4vw,60px)}

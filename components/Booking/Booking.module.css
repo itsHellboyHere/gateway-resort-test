@@ -1,0 +1,16 @@
+.book{position:relative;z-index:3;display:grid;grid-template-columns:1fr 1fr 1fr auto;width:min(820px,100%);background:var(--paper);color:var(--ink);border-radius:99px;text-align:left;padding:7px}
+.field{display:grid;align-content:center;gap:5px;height:58px;padding:0 24px;border:0;border-radius:99px;background:none;color:inherit;text-align:left;cursor:pointer;position:relative;transition:background .25s}
+.field span{font-size:14px;line-height:1.1;color:var(--soft)}.field b{font-weight:600;font-size:17px;line-height:1.15;white-space:nowrap}
+.field+.field::before{content:'';position:absolute;left:0;top:12px;bottom:12px;width:1px;background:var(--line)}
+.field:hover,.field[aria-expanded=true]{background:var(--mist)}
+.send{display:flex;align-items:center;justify-content:center;height:58px;padding:0 28px;border-radius:99px;background:var(--river);color:#fff;font:600 15px/1 var(--text);text-decoration:none;white-space:nowrap;transition:background .3s}.send:hover{background:#136069}
+/* Opens upward: the bar sits at the bottom of the screen. */
+.pop{position:absolute;left:0;bottom:calc(100% + 10px);background:var(--paper);color:var(--ink);border-radius:22px;animation:pop .35s var(--ease)}
+@keyframes pop{from{opacity:0;transform:translateY(12px)}}
+.guests{left:36%;display:flex;align-items:center;gap:10px;padding:10px}
+.guests output{min-width:92px;text-align:center;font-weight:600}
+.guests button{display:grid;place-items:center;width:48px;height:48px;border:1px solid var(--line);border-radius:50%;background:none;color:inherit;cursor:pointer}.guests button:disabled{opacity:.35;cursor:default}.guests svg{width:18px}
+@media(max-width:800px),(max-aspect-ratio:4/5){
+ .book{grid-template-columns:1fr 1fr;border-radius:22px;gap:4px}.field{border-radius:16px;height:54px;padding:0 14px}.field:nth-of-type(3)::before{display:none}.send{border-radius:16px;height:54px;padding:0 8px}
+ .pop{left:0;right:0}.guests{right:auto}
+}

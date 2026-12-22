@@ -1,0 +1,2 @@
+import { SITE_URL } from '@/content/site';
+export default function sitemap() { return [{ url: SITE_URL, changeFrequency: 'monthly', priority: 1 }]; }

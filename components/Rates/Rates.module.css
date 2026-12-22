@@ -1,0 +1,8 @@
+.rates{padding:clamp(90px,11vw,170px) var(--gut)}
+.plans{margin-top:clamp(32px,4vw,56px);border-top:1px solid var(--line)}
+.plan{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1.4fr) 170px auto;gap:12px 40px;align-items:center;padding:30px 0;border-bottom:1px solid var(--line)}
+.plan h3{font-size:clamp(28px,2.9vw,42px)}.plan p{color:var(--soft);max-width:44ch}
+.plan strong{font:500 30px/1.1 var(--text);letter-spacing:-.02em}.plan small{display:block;font:380 15px/1.4 var(--text);letter-spacing:0;color:var(--soft);margin-top:4px}
+.extras{display:flex;flex-wrap:wrap;gap:10px;margin:34px 0 0;padding:0;list-style:none}.extras li{display:flex;align-items:center;gap:10px;height:46px;padding:0 20px;border-radius:99px;background:var(--mist);font-size:16px;line-height:1}.extras b{font-weight:650}
+@media(max-width:480px){.extras{gap:8px}.extras li{padding:0 14px;gap:7px;font-size:15px;height:44px}}
+@media(max-width:900px){.plan{grid-template-columns:1fr auto}.plan h3,.plan p{grid-column:1/-1}}

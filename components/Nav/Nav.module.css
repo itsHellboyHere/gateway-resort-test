@@ -1,0 +1,15 @@
+.pill{position:fixed;z-index:30;top:20px;left:50%;transform:translateX(-50%);width:max-content;display:grid;grid-template-columns:104px auto 104px;align-items:center;height:56px;border-radius:99px;background:var(--mist);color:var(--ink);box-shadow:0 0 0 1.5px var(--paper)}
+.pill>*{display:flex;align-items:center;justify-content:center;height:56px;border:0;background:none;color:inherit;font:600 15px/1 var(--text);text-decoration:none;cursor:pointer;border-radius:99px}
+.pill .name{font:400 27px/1 var(--head);-webkit-text-stroke:.4px;padding:0 6px}
+.pill>*:hover{color:var(--river);text-decoration:underline;text-underline-offset:6px;text-decoration-thickness:1px}
+.menu{border:0;padding:0;margin:auto;width:min(1080px,calc(100vw - 24px));height:min(680px,calc(100dvh - 24px));max-width:none;max-height:none;border-radius:var(--r);background:var(--paper);color:var(--river);overflow:hidden}
+.menu:focus{outline:0}
+.menu::backdrop{background:rgba(8,38,43,.62)}
+.menu[open]{display:grid;grid-template-columns:1.1fr 1fr;animation:rise .6s var(--ease)}
+@keyframes rise{from{opacity:0;transform:translateY(28px)}}
+.menu nav{display:grid;align-content:center;gap:2px;padding:64px clamp(24px,5vw,64px) 24px}
+.menu nav a{display:flex;align-items:center;min-height:52px;text-decoration:none;font-size:clamp(46px,6vw,78px);transition:opacity .3s,transform .5s var(--ease)}
+.menu nav:has(a:hover) a{opacity:.35}.menu nav a:hover,.menu nav a:focus-visible{opacity:1;transform:translateX(12px)}
+.menu .shots{position:relative;margin:8px;border-radius:calc(var(--r) - 6px);overflow:hidden}.menu .shots img{object-fit:cover;opacity:0;transition:opacity .7s}.menu .shots img[data-on=true]{opacity:1}
+.menu .close{position:absolute;top:18px;left:clamp(24px,5vw,64px);height:44px;padding:0;border:0;background:none;font:600 15px/1 var(--text);color:var(--ink);cursor:pointer}
+@media(max-width:760px){.pill{grid-template-columns:84px auto 84px;height:52px;top:16px}.pill>*{height:52px}.menu[open]{grid-template-columns:1fr;grid-template-rows:auto 1fr}.menu nav a{min-height:58px;font-size:50px}}
